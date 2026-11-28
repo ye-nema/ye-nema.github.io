@@ -213,6 +213,3 @@
 .tone-pick .seg-hint { margin: 0; }
 .tones-demo { gap: 0; }
 
-/* «Скоро в App Store», поки застосунок не вийшов */
-.hero .soon { display: flex; width: fit-content; align-items: center; gap: 12px; margin: 0; font: 800 22px/1 "Fixel Display", -apple-system, sans-serif; color: var(--ink); }
-.hero .soon span { font: 700 14px/1 -apple-system, BlinkMacSystemFont, sans-serif; background: var(--ink); color: #FFFFFF; padding: 7px 12px; border-radius: 999px; }
